@@ -1,21 +1,36 @@
 Welcome to the IA_LJC_CITM wiki!
-Type of agents: clients, cambrers, porteros, camellos
 
-○ List of Structures
+This repository is a videogame project named "Disco Fever!" related with the main concepts and structures about artificial intelligence on videogames, done in Centre de la Imatge i Tecnologia Multimedia on the AI subject. The game will show a discotheque and the player will have to manage it, dealing with drunk people, avoiding fights between the crowd and selling alcohol (and drugs) at a good price.
 
-barres, podiums, lavabos, zona de joc (futbolín)
+_Type of agents_
+* clients: the people that will pay to enter on your discotheque and to pay for a drink and dance. Some of them will pay for drugs too.
+* security: Entity that will control possible fights between drunk and drugged people and will control the main entrance, avoiding people to jumping the queue. Different levels of action.
+    
+_List of Structures_
 
-○ Atomic Behaviours
+* Dance floor
+* Bars
+* Toilets
+* Podiums
+* Queue
+* Drug dealer
 
-Clientes: ballar, consumir (alcohol i drogues), baralles (amb clients conflictius), necessitats al lavabo, pujar al podium
-Porters: control entrada, treure gent borratxa, gent dels lavabos (drogues, sexe), control de baralles que es poden descontrolar. Control de la seva tolerancia per tot lo anterior.
-Cambrers: Estructura.
-Camellos: Estructura.
+_Atomic Behaviours_
+* Dance
+* Ask for a drink: On the bar.
+* Buy drugs   
+* Drink
+* Go to the toilet
+* Puke
+* Fight
+* Wait on the queue
+* Stop fights
+* Kick out people from the disco
 
-○ Player influence to destabilize the ecosystem
+_Player influence to destabilize the ecosystem_
 
-Pot despedir gent. Comprar alcohol, pagar sous, clases de DJ, infrastructures (barres, altaveus), gent que evita porters.
+The player must find the balance between the people happiness (with alcohol, drugs, dancing on podiums) ant not to overcome dangerous excitement levels. Waves must be paid and the player may contract some better DJ's (best music) to rise happiness. Discotheque personal might be sacked.
 
-○ Costs / Money sources
+_Costs / Money sources_
 
-Paga per entrar i per consumir (drogues i alcohol). Comissions per drogues que pots pressionar al camell. Popularitat de la discoteca. Happy hour -> boost with money. Bo per popularitat i dolent por desfase i money. Deixar entrar més dones per atreure homes. Equipo SWAT con helicópteros.
+People will pay to enter on the disco and for every drink that they will have. You can obtain some benefits from the drug dealer if you let him sell them on the toilets (Selling drugs will have its commission, depending on how you treat your drug dealer). But people will lose control more quickly.
