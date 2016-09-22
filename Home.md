@@ -4,12 +4,12 @@ This repository is a videogame project named "Disco Fever!" related with the mai
 
 _Type of agents_
 * clients: the people that will pay to enter on your discotheque and to pay for a drink and dance. Some of them will pay for drugs too.
-* security: Entity that will control possible fights between drunk and drugged people and will control the main entrance, avoiding people to jumping the queue. Different levels of action.
+* security: Entity that will control possible fights between drunk and drugged people and will control the main entrance, avoiding people to jumping the queue.
     
 _List of Structures_
 
 * Dance floor
-* Bars
+* Bars / waiters
 * Toilets
 * Podiums
 * Queue
@@ -29,8 +29,8 @@ _Atomic Behaviours_
 
 _Player influence to destabilize the ecosystem_
 
-The player must find the balance between the people happiness (with alcohol, drugs, dancing on podiums) ant not to overcome dangerous excitement levels. Waves must be paid and the player may contract some better DJ's (best music) to rise happiness. Discotheque personal might be sacked.
+The player must find the balance between the people happiness (with alcohol, drugs, dancing on podiums) and not to overcome dangerous excitement levels. Waves must be paid (security) and the player may contract some better DJ's (best music) to rise happiness. Security personal might be sacked.
 
 _Costs / Money sources_
 
-People will pay to enter on the disco and for every drink that they will have. You can obtain some benefits from the drug dealer if you let him sell them on the toilets (Selling drugs will have its commission, depending on how you treat your drug dealer). But people will lose control more quickly.
+People will pay to enter on the disco and for every drink that they will have. You can obtain some benefits from the drug dealer if you let him sell them on the toilets (Selling drugs will have its commission, depending on how you treat your drug dealer). But people will lose control more quickly and the popularity of the disco might drop off.
