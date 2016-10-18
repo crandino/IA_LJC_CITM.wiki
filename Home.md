@@ -4,15 +4,21 @@ This repository is a videogame project named "Disco Fever!" related with the mai
 
 _Type of agents_
 * clients: the people that will pay to enter on your discotheque and to pay for a drink and dance. Some of them will pay for drugs too.
+  * Punk: More likely to initiate fights and to jump queue.
+  * Preppy: It consumes more alcohol and therefore, it needs to go to the toilet.
+  * Latin lover: It loves dancing, dancing and dancing.
+  * Hippie: The only goal is to get drugs! 
 * security: Entity that will control possible fights between drunk and drugged people and will control the main entrance, avoiding people to jumping the queue.
+* waiters: Serve drinks on the bar. When it is running out of alcohol, he/she fetch more to the store.
+* drug dealer: He/She will stay on the toilets and will offer wonderful substances to the people that get in.
     
 _List of Structures_
 
 * Dance floor
-* Bars / waiters
+* Bars
 * Toilets
-* Podiums
-* Queue
+* Queue (Entrance)
+* Storage
 * Drug dealer
 
 _Atomic Behaviours_
@@ -34,3 +40,7 @@ The player must find the balance between the people happiness (with alcohol, dru
 _Costs / Money sources_
 
 People will pay to enter on the disco and for every drink that they will have. You can obtain some benefits from the drug dealer if you let him sell them on the toilets (Selling drugs will have its commission, depending on how you treat your drug dealer). But people will lose control more quickly and the popularity of the disco might drop off.
+
+_TODOs_
+
+* Add podiums.
